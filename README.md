@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.0**](https://github.com/yumorgan34-netizen/Fallout-New-Vegas-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Fallout-New-Vegas-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Fallout-New-Vegas-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.0.9**](https://github.com/yumorgan34-netizen/Fallout-New-Vegas-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Fallout-New-Vegas-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Fallout-New-Vegas-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -23,7 +23,7 @@
 | **اللعبة** | Fallout: New Vegas |
 | **المعرّف على Steam** | [22380](https://store.steampowered.com/app/22380) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.0 — 2026-12-25 |
+| **الإصدار** | v1.0.9 — 2026-12-26 |
 | **حجم الحزمة** | 41.4 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — برنامج تثبيت + ملفات ترجمة |
 
@@ -38,6 +38,7 @@
 - نسخة أصلية من **Fallout: New Vegas** على Steam (رقم اللعبة 22380) — Windows.
 - إغلاق اللعبة تمامًا قبل التثبيت.
 - ملفات اللعبة الأصلية يجب أن تكون غير معدّلة.
+- أزل أي تعريب عربي آخر (أو ملفات DLC معرّبة) قبل تثبيت هذا التعريب.
 
 ## التثبيت
 
@@ -72,7 +73,7 @@ FalloutNewVegasArabic.exe --uninstall --game "مسار مجلد اللعبة"
 ## التحقق من الحزمة
 
 ```bat
-certutil -hashfile Fallout_New_Vegas_Arabic_v1.0.zip SHA256
+certutil -hashfile Fallout_New_Vegas_ar_v1.0.9.zip SHA256
 ```
 
 البصمة الصحيحة موجودة في `SHA256SUMS.txt`.
@@ -86,11 +87,18 @@ certutil -hashfile Fallout_New_Vegas_Arabic_v1.0.zip SHA256
 - لا توجد خانة لغة عربية منفصلة في اللعبة؛ تُستبدل النصوص الأصلية بالعربية.
 - الصور والنصوص المطبوعة فيها تبقى كما هي.
 - بعض النصوص الطويلة قد تُقص في الصناديق الضيقة.
+- **DLC:** التعريب يغطي اللعبة الأساسية فقط. مع نسخة Ultimate Edition أو وجود ملفات DLC قد تعود بعض نصوص اللعبة الأساسية إلى الإنجليزية؛ لأن ملفات DLC تتجاوز تعديلات `FalloutNV.esm` (قاعدة «آخر ملف يفوز» في المحرك). الدعم الكامل للـDLC يحتاج ملفات DLC الأصلية.
+- **التعريبات الأخرى:** لا تخلط هذا التعريب مع تعريب عربي آخر؛ خلط تعريبين (أو خطوط تعريب آخر مع خط هذا التعريب) يجعل بعض النصوص تظهر حروفًا مبعثرة. أزل أي تعريب سابق ثم ثبّت هذا التعريب.
 - إن ظهرت مربعات مكان الحروف، أرسل صورة الشاشة.
 - الترجمة غير رسمية، أُعدّت لهذه اللعبة وحدها؛ وأي تحديث من المطوّر قد يحتاج نسخة جديدة.
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.0.9 — 2026-12-26
+
+- إصلاح ترتيب أسطر الحوارات الطويلة: كان المحرك يعيد لفّ السطر الطويل فيظهر جزء من نهاية الجملة قبل بدايتها؛ صار اللفّ المسبق بعرض آمن أصغر.
+- توضيح حدود التوافق مع DLC والتعريبات العربية الأخرى في قسم «حدود التعريب».
 
 ### v1.0 — 2026-12-25
 
@@ -114,6 +122,8 @@ certutil -hashfile Fallout_New_Vegas_Arabic_v1.0.zip SHA256
 ## English
 
 An Arabic localization for Fallout: New Vegas (Steam): menus, settings, dialogue, messages, names and descriptions in Arabic, with correct Arabic text display and direction.
+
+Covers the base game only. With DLC (Ultimate Edition) installed, some base-game lines can revert to English because DLC plugins override records in `FalloutNV.esm` (the engine's last-plugin-wins rule); full DLC support requires the original DLC files. Do not mix this localization with another Arabic translation or its fonts; uninstall any previous Arabic mod first.
 
 Install: close the game, unzip the pack, run `FalloutNewVegasArabic.exe`, check the game folder (found automatically) and press **ثبّت التعريب** (install). No Python needed. Remove with the same tool; verifying game files in Steam also works. Save files are never touched.
 
